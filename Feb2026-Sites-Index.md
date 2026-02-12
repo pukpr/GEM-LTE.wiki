@@ -2,6 +2,8 @@
 
 This directory contains climate model data for Mean Sea Level (MSL) tide gauge stations and climate indices analyzed using the GEM-LTE tidal modeling system.
 
+> **See also**: [[Related-Resources]] for books, blog, and collaborative projects
+
 ## Climate Indices
 
 Climate oscillations and indices representing large-scale ocean-atmosphere patterns:
