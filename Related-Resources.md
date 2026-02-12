@@ -96,7 +96,7 @@ The blog embodies open science principles:
 ### Azimuth Project
 
 **GitHub**: https://github.com/azimuth-project  
-**Wiki**: http://www.azimuthproject.org/
+**Forum**:  https://github.com/orgs/azimuth-project/discussions
 
 **Description:**
 
@@ -128,7 +128,7 @@ Both projects share:
 
 **Resources from Azimuth:**
 
-- [Forum discussions on ENSO]( https://github.com/azimuth-project)
+- [Archived Forum discussions on ENSO](https://web.archive.org/web/20190130165945/http://azimuthproject.org/azimuth/show/Azimuth+Project) -- the original forum was deleted
 - [John Baez's blog series on El Niño](https://johncarlosbaez.wordpress.com/category/climate/)
 - Network analysis tools applicable to climate data
 - Educational materials on differential equations in climate science
