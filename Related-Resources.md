@@ -128,7 +128,7 @@ Both projects share:
 
 **Resources from Azimuth:**
 
-- [Forum discussions on ENSO](http://forum.azimuthproject.org/)
+- [Forum discussions on ENSO]( https://github.com/azimuth-project)
 - [John Baez's blog series on El Niño](https://johncarlosbaez.wordpress.com/category/climate/)
 - Network analysis tools applicable to climate data
 - Educational materials on differential equations in climate science
