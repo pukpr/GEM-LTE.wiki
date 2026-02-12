@@ -91,7 +91,21 @@ The blog embodies open science principles:
 
 ---
 
+### GeoEnergy Math repos
+
+These were scratch pad repositories for exploring concepts
+
+**GitHub**: https://github.com/pukpr/GeoEnergyMath
+**GIST**:   https://gist.github.com/pukpr/
+
+### My Earth sciences GitHub page
+
+**GitHub.io**:  https://Pukite.com
+
+---
+
 ## Collaborative Projects
+
 
 ### Azimuth Project
 
