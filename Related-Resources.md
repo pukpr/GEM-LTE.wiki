@@ -192,6 +192,7 @@ Source for dLOD (day length) and polar motion data
 - Python climate libraries (xarray, netCDF4)
 - R packages for time series analysis
 - MATLAB Climate Data Toolbox
+- [Pukite QBO Pressure-Level Explorer](https://pukpr.github.io/GEM-LTE/pukite-qbo.html) - simple interactive QBO simulator for exploring pressure-level behavior and sideband settings in the browser
 
 **Tidal Prediction:**
 - XTide (harmonic tidal prediction)
