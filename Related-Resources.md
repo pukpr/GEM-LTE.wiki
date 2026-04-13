@@ -188,11 +188,15 @@ Source for dLOD (day length) and polar motion data
 
 ### Complementary Tools
 
-**Climate Data Analysis:**
+**Project-specific interactive tools:**
+- [Pukite QBO Pressure-Level Explorer](https://pukpr.github.io/GEM-LTE/pukite-qbo.html) - simple interactive QBO simulator for exploring pressure-level behavior and sideband settings in the browser
+- [GEM-LTE Holdout Validation Viewer](https://pukpr.github.io/GEM-LTE/gem-lte-results.html) - interactive dashboard for browsing 1940-1970 holdout-validation results across tide gauges and climate indices
+- [Chandler Wobble Explorer](https://pukpr.github.io/ChandlerWobble/) - interactive visualization for exploring Chandler wobble and related Earth-orientation behavior
+
+**General climate data analysis:**
 - Python climate libraries (xarray, netCDF4)
 - R packages for time series analysis
 - MATLAB Climate Data Toolbox
-- [Pukite QBO Pressure-Level Explorer](https://pukpr.github.io/GEM-LTE/pukite-qbo.html) - simple interactive QBO simulator for exploring pressure-level behavior and sideband settings in the browser
 
 **Tidal Prediction:**
 - XTide (harmonic tidal prediction)
