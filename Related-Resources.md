@@ -96,6 +96,7 @@ The blog embodies open science principles:
 These were scratch pad repositories for exploring concepts
 
 **GitHub**: https://github.com/pukpr/GeoEnergyMath
+**Lineage**: [GeoEnergyMath Lineage](https://github.com/pukpr/GEM-LTE/blob/main/docs/GeoEnergyMath-Lineage.md) - traces which Ada sources, data files, and runtime conventions carried from GeoEnergyMath into GEM-LTE
 **GIST**:   https://gist.github.com/pukpr/
 
 ### My Earth sciences GitHub page
