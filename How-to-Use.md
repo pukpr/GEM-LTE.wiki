@@ -42,8 +42,7 @@ bash scripts/aggregate_sites.sh
 ### Typical regional-average run
 
 The sample command in `scripts/aggregate_sites.txt` captures the intended flag
-combination, but it still uses the older `spike.py` name. Run the same pattern
-with the current script `scripts/aggregate_sites.py`:
+combination for `scripts/aggregate_sites.py`:
 
 ```bash
 python3 scripts/aggregate_sites.py \
