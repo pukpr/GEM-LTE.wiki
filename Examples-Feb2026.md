@@ -41,7 +41,11 @@ The software models how different manifolds handle the forcing:
 * **ENSO (Nino4):** High "topological stiffness." It applies a $1/X$ wavenumber modulation to cancel long-period drifts. The manifold is "pinned" so tightly that long-wave variations are modulated into high-frequency "oblivion."
 * **AMO/PDO:** Lower stiffness. These systems allow for **Period Halving** (or frequency doubling). A 120-year latent tidal period is "rectified" by the manifold into a 60-year observable cycle.
 
+<img width="1024" height="762" alt="image" src="https://github.com/user-attachments/assets/860ea786-731f-4728-83fa-8230fcb2e1a3" />
 
+<img width="1024" height="764" alt="image" src="https://github.com/user-attachments/assets/2ec59bc4-9688-41ce-a015-b3c22ba23866" />
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/9f465e01-965d-4024-bf5d-d9d1b3e29c80" />
 
 ---
 
